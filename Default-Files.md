@@ -1,6 +1,7 @@
 This page contains the default content of each file in MCDiscord in case you encounter any errors or want to revert back to its original state.
 
 ## bot.yml
+```
 #
 # Thank you for using MCDiscord, below is the configuration for the Discord bot
 # If you have any questions or encounter an issue, please join the Discord server for help:
@@ -183,8 +184,10 @@ utilities:
     words:
       - some_message1
       - some_message2
+```
 
 ## example_command.yml
+```
 settings:
   prefix: "/"
   description: "Get the IP for the server"
@@ -195,30 +198,9 @@ execute:
     title: "IP"
     description: "The IP for the server is: 1234.567.8910"
     color: "255,0,0"
+```
 
 ## en.yml
-minecraft:
-  only-players: "&cOnly players can use this command"
-  no-permission: "&cYou do not have permission to use this command"
-  already-linking: "&cYou are already involved in linking your account"
-  already-linked: "&cYou have already linked your account"
-  link-message: "&aType /link %code% in the Discord server to link your account, your code will expire in %time% seconds"
-  link-expired: "&cYour code to link accounts has expired"
-  linking-disabled: "&cLinking has been disabled in your config"
-  reloaded: "&aConfig reloaded"
-discord:
-  link-command-description: "Use this command after you get your code from the Minecraft server to link your accounts"
-  link-command-arg: "Input your code"
-  link-usage: "Incorrect usage: %prefix%link <code>"
-  not-linking: "You are not actively involved in linking your account or you have entered the wrong code"
-  already-linked: "You have already linked your accounts"
-  wrong-prefix: "Your current prefix is set to: %prefix%"
-  linking-disabled: "Linking has been disabled in your config"
-  linked-command-description: "Use this command to check if a player is linked & to get their UUID or ID"
-  linked-command-arg1: "User to check"
-  linked-command-arg2: "Player to check"
-  linked-usage: "Incorrect usage: %prefix%linked |user| |player|"
-  not-linked: "User has not linked their account"
 
 ## es.yml
 
