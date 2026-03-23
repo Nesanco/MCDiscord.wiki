@@ -40,7 +40,7 @@ If you want to make your bot private so other people can't add it to their serve
 <img width="1668" height="502" alt="image" src="https://github.com/user-attachments/assets/ef481a41-d714-4878-8dd2-a2b3fdd03653" />
 
 Go back to the "Bot" section and turn "Public Bot" off, then save changes
-<img width="3193" height="1486" alt="image" src="https://github.com/user-attachments/assets/001c3a3b-0c99-4e3a-8db7-47e44af4fe98" />
+<img width="1703" height="256" alt="image" src="https://github.com/user-attachments/assets/7a3f6856-acfb-4cf8-a7a8-92bd440b1a39" />
 
 Step 7.
 Go to the "OAuth2" section and select "bot" in the "OAuth2 URL Generator" (you may need to scroll down a little bit), then you will see another panel below with a list of permissions, the permissions enabled in the screenshot are the ones required for the bot to function
