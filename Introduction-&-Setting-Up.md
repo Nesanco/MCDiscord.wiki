@@ -24,7 +24,9 @@ Go to the [Discord Developer Portal](https://discord.com/developers/applications
 
 Step 2.
 Create a new application, name it whatever you want, this will be the name of your Discord bot as it appears in your server
-<img width="2162" height="1251" alt="image" src="https://github.com/user-attachments/assets/e3711c00-c4d8-4e59-a0cf-753642e96eb8" />
+<img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
+<img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
+
 
 Step 3.
 Go to the "Bot" section and enable the 3 Presence Intents (you might need to scroll down a little bit) as shown in the image, then save changes
