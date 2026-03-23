@@ -27,7 +27,7 @@ Create a new application, name it whatever you want, this will be the name of yo
 <img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
 
 Step 3.
-Go to the "Bot" section and enable the 3 Presence Intents (you might need to scroll down a little bit) as shown in the image, then save changes
+Go to the "Bot" section and enable the 3 Privileged Gateway Intents (you might need to scroll down a little bit) as shown in the image, then save changes
 <img width="1704" height="589" alt="image" src="https://github.com/user-attachments/assets/2c17fa32-5d43-4b10-b637-66c10c2316a8" />
 
 Step 4.
