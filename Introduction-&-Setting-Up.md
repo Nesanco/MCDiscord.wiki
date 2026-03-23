@@ -37,7 +37,7 @@ Reset your bots token by clicking "Reset Token" in the same "Bot" section. Write
 Step 5 & 6 (Optional but recommended).
 
 If you want to make your bot private so other people can't add it to their servers, go to the "Installation" section, click the "Install Link" dropdown, and set it to "None", then save changes
-<img width="3157" height="1087" alt="image" src="https://github.com/user-attachments/assets/af0d8e48-f96e-4993-b605-a8ba2a01ab82" />
+<img width="1668" height="502" alt="image" src="https://github.com/user-attachments/assets/ef481a41-d714-4878-8dd2-a2b3fdd03653" />
 
 Go back to the "Bot" section and turn "Public Bot" off, then save changes
 <img width="3193" height="1486" alt="image" src="https://github.com/user-attachments/assets/001c3a3b-0c99-4e3a-8db7-47e44af4fe98" />
