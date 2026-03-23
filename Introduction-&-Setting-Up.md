@@ -26,10 +26,9 @@ Step 2.
 Create a new application, name it whatever you want, this will be the name of your Discord bot as it appears in your server
 <img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
 
-
 Step 3.
 Go to the "Bot" section and enable the 3 Presence Intents (you might need to scroll down a little bit) as shown in the image, then save changes
-<img width="3229" height="1555" alt="image" src="https://github.com/user-attachments/assets/fad76ae8-7181-48a4-8c9c-28c8ea8445d6" />
+<img width="1704" height="589" alt="image" src="https://github.com/user-attachments/assets/2c17fa32-5d43-4b10-b637-66c10c2316a8" />
 
 Step 4.
 Reset your bots token by clicking "Reset Token" in the same "Bot" section. Write down your bot's token, you will need it later. **DO NOT GIVE YOUR BOT'S TOKEN TO ANYONE**
