@@ -7,7 +7,7 @@ Open your user settings
 
 Step 2.
 Go to "Advanced" and enable "Developer Mode"
-<img width="1933" height="1706" alt="image" src="https://github.com/user-attachments/assets/21ac66d0-97de-4f78-b610-3a91c4fedbf6" />
+<img width="1062" height="356" alt="image" src="https://github.com/user-attachments/assets/c3306091-81ab-45ef-a036-7aa11d1be397" />
 
 To get the ID of a channel, right click it and click "Copy Channel ID"
 <img width="447" height="753" alt="image" src="https://github.com/user-attachments/assets/f0d8e0b0-f96a-4137-a257-ae9a80710d28" />
