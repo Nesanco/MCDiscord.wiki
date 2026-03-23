@@ -28,8 +28,10 @@ status:
   text: "Bot created with MCDiscord"
   # ONLY used with the STREAMING status, URL of whatever you want to stream (YouTube, Twitch, etc), must be a valid link
   url: ""
+```
 
 ## config.yml
+```
 #
 # Thank you for using MCDiscord, below is the configuration for the features of this plugin
 # If you have any questions or encounter an issue, please join the Discord server for help:
