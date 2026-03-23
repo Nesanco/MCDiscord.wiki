@@ -1,12 +1,12 @@
 ## Enabling Developer Mode
 If you plan on configuring MCDiscord, you must enable Discord developer mode so you can get channel IDs and role IDs. Enabling this does not do anything to your account other than allowing you to get IDs for channels, roles, messages, etc.
 
-Step 1. 
+**Step 1.**
 Open your user settings
 
 <img width="530" height="82" alt="image" src="https://github.com/user-attachments/assets/9c78e4c9-b745-4d4f-9f48-0693b52f9d65" />
 
-Step 2.
+**Step 2.**
 Go to "Advanced" and enable "Developer Mode"
 <img width="1062" height="356" alt="image" src="https://github.com/user-attachments/assets/c3306091-81ab-45ef-a036-7aa11d1be397" />
 
@@ -19,34 +19,33 @@ To get the ID of a role, go to your server's settings, go to roles, then right c
 ## Creating Your Bot
 This section tells you how to create the Discord bot and set it up so it works with the plugin.
 
-Step 1.
+**Step 1.**
 Go to the [Discord Developer Portal](https://discord.com/developers/applications) and sign in to your Discord account
 
-Step 2.
+**Step 2.**
 Create a new application, name it whatever you want, this will be the name of your Discord bot as it appears in your server
 <img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
 
-Step 3.
+**Step 3.**
 Go to the "Bot" section and enable the 3 Privileged Gateway Intents (you might need to scroll down a little bit) as shown in the image, then save changes
 <img width="1704" height="589" alt="image" src="https://github.com/user-attachments/assets/2c17fa32-5d43-4b10-b637-66c10c2316a8" />
 
-Step 4.
+**Step 4.**
 Reset your bots token by clicking "Reset Token" in the same "Bot" section. Write down your bot's token, you will need it later. **DO NOT GIVE YOUR BOT'S TOKEN TO ANYONE**
 <img width="1135" height="178" alt="image" src="https://github.com/user-attachments/assets/98755e5c-a4c4-4aec-ac18-326ea73065f7" />
 
-Step 5 & 6 (Optional but recommended).
-
+**Step 5 & 6 (Optional but recommended).**
 If you want to make your bot private so other people can't add it to their servers, go to the "Installation" section, click the "Install Link" dropdown, and set it to "None", then save changes
 <img width="1668" height="502" alt="image" src="https://github.com/user-attachments/assets/ef481a41-d714-4878-8dd2-a2b3fdd03653" />
 
 Go back to the "Bot" section and turn "Public Bot" off, then save changes
 <img width="1703" height="256" alt="image" src="https://github.com/user-attachments/assets/7a3f6856-acfb-4cf8-a7a8-92bd440b1a39" />
 
-Step 7.
+**Step 7.**
 Go to the "OAuth2" section and select "bot" in the "OAuth2 URL Generator" (you may need to scroll down a little bit), then you will see another panel below with a list of permissions, the permissions enabled in the screenshot are the ones required for the bot to function
 <img width="1379" height="1778" alt="image" src="https://github.com/user-attachments/assets/d552c4a7-0f14-474b-83e7-8b73315b03f2" />
 
-Step 8.
+**Step 8.**
 Below the permissions panel, you will see a "Generated URL", copy and paste this URL in to your browser and add your bot to your server
 <img width="1662" height="220" alt="image" src="https://github.com/user-attachments/assets/82643375-c7e3-4464-a0ac-10295a3a1f96" />
 
