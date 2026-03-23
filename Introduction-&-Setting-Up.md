@@ -25,7 +25,6 @@ Go to the [Discord Developer Portal](https://discord.com/developers/applications
 Step 2.
 Create a new application, name it whatever you want, this will be the name of your Discord bot as it appears in your server
 <img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
-<img width="1727" height="172" alt="image" src="https://github.com/user-attachments/assets/c620866f-fb57-4f12-ae43-dfa8fefd4e8a" />
 
 
 Step 3.
