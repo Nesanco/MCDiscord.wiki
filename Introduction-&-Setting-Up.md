@@ -14,7 +14,7 @@ To get the ID of a channel, right click it and click "Copy Channel ID"
 <img width="447" height="753" alt="image" src="https://github.com/user-attachments/assets/f0d8e0b0-f96a-4137-a257-ae9a80710d28" />
 
 To get the ID of a role, go to your server's settings, go to roles, then right click the 3 dots next to the role and click "Copy Role ID"
-<img width="1737" height="1408" alt="image" src="https://github.com/user-attachments/assets/590ef928-a51c-4937-9748-748a1313c6ad" />
+<img width="1317" height="401" alt="image" src="https://github.com/user-attachments/assets/51cad40c-8e79-4919-9fc3-0f0a48511039" />
 
 ## Creating Your Bot
 This section tells you how to create the Discord bot and set it up so it works with the plugin.
