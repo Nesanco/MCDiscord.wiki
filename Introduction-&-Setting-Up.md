@@ -44,7 +44,7 @@ Go back to the "Bot" section and turn "Public Bot" off, then save changes
 
 Step 7.
 Go to the "OAuth2" section and select "bot" in the "OAuth2 URL Generator" (you may need to scroll down a little bit), then you will see another panel below with a list of permissions, the permissions enabled in the screenshot are the ones required for the bot to function
-<img width="2908" height="1865" alt="image" src="https://github.com/user-attachments/assets/bbc13dc4-82f3-4b1e-99f6-c245a5f7fc4e" />
+<img width="1379" height="1778" alt="image" src="https://github.com/user-attachments/assets/d552c4a7-0f14-474b-83e7-8b73315b03f2" />
 
 Step 8.
 Below the permissions panel, you will see a "Generated URL", copy and paste this URL in to your browser and add your bot to your server
