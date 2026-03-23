@@ -2,7 +2,8 @@
 If you plan on configuring MCDiscord, you must enable Discord developer mode so you can get channel IDs and role IDs. Enabling this does not do anything to your account other than allowing you to get IDs for channels, roles, messages, etc.
 
 Step 1. 
-Open your user settings\n
+Open your user settings
+
 <img width="530" height="82" alt="image" src="https://github.com/user-attachments/assets/9c78e4c9-b745-4d4f-9f48-0693b52f9d65" />
 
 Step 2.
